@@ -7,3 +7,5 @@ TotalChars                          : 3,434,668
 TotalLines                          : 85,546  
 EstimatedTokens_Conservative        : 1,144,889  
 EstimatedTokens_OfficialRuleOfThumb : 858,667  
+
+Not that your entire repo will be in context for every prompt/agent you do, but when you really need an LLM to reason over your entire codebase, this will help you choose the appropriate LLM model with a proper context size.  
