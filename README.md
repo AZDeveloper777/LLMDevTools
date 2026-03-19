@@ -1,4 +1,5 @@
 ContextEstimator.ps1  
+based on logic from token_code_metrics.md  
 Analyzes files in the current folder and down to calculate context window size to grok the entire code base  
 generates something like:  
 Files                               : 108  
